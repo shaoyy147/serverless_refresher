@@ -1,0 +1,20 @@
+# 日志文件
+*.log
+
+# 临时文件
+tmp/
+temp/
+
+# 环境变量文件（本地测试用）
+.env
+.env.local
+
+# IDE文件
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+dev.md
